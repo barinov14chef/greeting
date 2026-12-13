@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="referrer" content="no-referrer" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://cdn.jsdelivr.net https://raw.githubusercontent.com; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; child-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none';"
+  />
+  <title>Личное сообщение для Анастасии</title>
+
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="dns-prefetch" href="https://raw.githubusercontent.com" />
+  <link rel="preconnect" href="https://raw.githubusercontent.com" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    rel="preload"
+    as="image"
+    fetchpriority="high"
+    referrerpolicy="no-referrer"
+    href="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D0%BC%D0%B2%D0%B0%D0%BC%D0%B0%D0%B2%D0%BC.png"
+  />
+  <link
+    rel="preload"
+    as="image"
+    fetchpriority="high"
+    referrerpolicy="no-referrer"
+    href="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D1%8B%D0%B2%D1%81%D1%87%D1%81.png"
+  />
+  <link
+    rel="preload"
+    as="image"
+    fetchpriority="high"
+    referrerpolicy="no-referrer"
+    href="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D0%B2%D0%B0%D0%BC%D0%B0%D0%BC%D1%81.png"
+  />
+  <link
+    rel="preload"
+    as="image"
+    fetchpriority="high"
+    referrerpolicy="no-referrer"
+    href="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D1%8B%D0%B2%D1%81%D0%B2%D0%B2%D0%BC.png"
+  />
+  <link
+    rel="preload"
+    as="image"
+    fetchpriority="high"
+    referrerpolicy="no-referrer"
+    href="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D0%B2%D1%8B%D0%B0%D1%81%D1%81.png"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    :root {
+      --font-display: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --accent-blue: #2563eb;
+      --accent-blue-hover: #1d4ed8;
+      --accent-orange: #ea580c;
+      --accent-purple: #7c3aed;
+      --accent-green: #16a34a;
+      --accent-pink: #f4a7c3;
+
+      --card-bg: #ffffff;
+      --card-body: #374151;
+      --ink-dark: #111827;
+      --ink-muted: #64748b;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #0b0f19;
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+    }
+
+    #stage {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: #0b0f19;
+    }
+
+    .bg-layer {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      will-change: opacity;
+    }
+
+    #bg-dark {
+      opacity: 1;
+      background: radial-gradient(ellipse at 50% 42%, #131e36 0%, #0b101d 60%, #070a12 100%);
+    }
+
+    #bg-dark-orange {
+      opacity: 0;
+      background: radial-gradient(ellipse at 50% 42%, #2b160a 0%, #180c05 60%, #0e0703 100%);
+    }
+
+    #bg-dark-purple {
+      opacity: 0;
+      background: radial-gradient(ellipse at 50% 42%, #221338 0%, #130b21 60%, #090510 100%);
+    }
+
+    #bg-dark-green {
+      opacity: 0;
+      background: radial-gradient(ellipse at 50% 42%, #0d2618 0%, #07160e 60%, #040c08 100%);
+    }
+
+    #bg-light {
+      opacity: 0;
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 50%, #f1f5f9 100%);
+    }
+
+    .shimmer-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+
+    #d-orb-1 {
+      width: 74vw;
+      height: 74vw;
+      max-width: 940px;
+      max-height: 940px;
+      top: -22%;
+      left: -14%;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.44) 0%, rgba(37, 99, 235, 0.18) 46%, transparent 72%);
+      filter: blur(42px);
+    }
+
+    #d-orb-2 {
+      width: 70vw;
+      height: 70vw;
+      max-width: 880px;
+      max-height: 880px;
+      bottom: -24%;
+      right: -12%;
+      background: radial-gradient(circle, rgba(96, 165, 250, 0.36) 0%, rgba(29, 78, 216, 0.16) 46%, transparent 72%);
+      filter: blur(46px);
+    }
+
+    #d-orb-3 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 740px;
+      max-height: 740px;
+      top: 22%;
+      left: 34%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.28) 0%, rgba(30, 64, 175, 0.12) 48%, transparent 72%);
+      filter: blur(48px);
+    }
+
+    #d-orb-4 {
+      width: 62vw;
+      height: 62vw;
+      max-width: 780px;
+      max-height: 780px;
+      bottom: 8%;
+      left: 14%;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.26) 0%, rgba(15, 23, 42, 0.08) 52%, transparent 74%);
+      filter: blur(44px);
+    }
+
+    #do-orb-1 {
+      width: 74vw;
+      height: 74vw;
+      max-width: 940px;
+      max-height: 940px;
+      top: -22%;
+      left: -14%;
+      background: radial-gradient(circle, rgba(249, 115, 22, 0.44) 0%, rgba(234, 88, 12, 0.18) 46%, transparent 72%);
+      filter: blur(42px);
+    }
+
+    #do-orb-2 {
+      width: 70vw;
+      height: 70vw;
+      max-width: 880px;
+      max-height: 880px;
+      bottom: -24%;
+      right: -12%;
+      background: radial-gradient(circle, rgba(251, 146, 60, 0.36) 0%, rgba(194, 65, 12, 0.16) 46%, transparent 72%);
+      filter: blur(46px);
+    }
+
+    #do-orb-3 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 740px;
+      max-height: 740px;
+      top: 22%;
+      left: 34%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.28) 0%, rgba(154, 52, 18, 0.12) 48%, transparent 72%);
+      filter: blur(48px);
+    }
+
+    #do-orb-4 {
+      width: 62vw;
+      height: 62vw;
+      max-width: 780px;
+      max-height: 780px;
+      bottom: 8%;
+      left: 14%;
+      background: radial-gradient(circle, rgba(234, 88, 12, 0.25) 0%, rgba(67, 20, 7, 0.08) 52%, transparent 74%);
+      filter: blur(44px);
+    }
+
+    #dp-orb-1 {
+      width: 74vw;
+      height: 74vw;
+      max-width: 940px;
+      max-height: 940px;
+      top: -22%;
+      left: -14%;
+      background: radial-gradient(circle, rgba(168, 85, 247, 0.44) 0%, rgba(124, 58, 237, 0.18) 46%, transparent 72%);
+      filter: blur(42px);
+    }
+
+    #dp-orb-2 {
+      width: 70vw;
+      height: 70vw;
+      max-width: 880px;
+      max-height: 880px;
+      bottom: -24%;
+      right: -12%;
+      background: radial-gradient(circle, rgba(192, 132, 252, 0.36) 0%, rgba(109, 40, 217, 0.16) 46%, transparent 72%);
+      filter: blur(46px);
+    }
+
+    #dp-orb-3 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 740px;
+      max-height: 740px;
+      top: 22%;
+      left: 34%;
+      background: radial-gradient(circle, rgba(139, 92, 246, 0.28) 0%, rgba(76, 29, 149, 0.12) 48%, transparent 72%);
+      filter: blur(48px);
+    }
+
+    #dp-orb-4 {
+      width: 62vw;
+      height: 62vw;
+      max-width: 780px;
+      max-height: 780px;
+      bottom: 8%;
+      left: 14%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.25) 0%, rgba(46, 16, 101, 0.08) 52%, transparent 74%);
+      filter: blur(44px);
+    }
+
+    #dg-orb-1 {
+      width: 74vw;
+      height: 74vw;
+      max-width: 940px;
+      max-height: 940px;
+      top: -22%;
+      left: -14%;
+      background: radial-gradient(circle, rgba(34, 197, 94, 0.42) 0%, rgba(22, 163, 74, 0.18) 46%, transparent 72%);
+      filter: blur(42px);
+    }
+
+    #dg-orb-2 {
+      width: 70vw;
+      height: 70vw;
+      max-width: 880px;
+      max-height: 880px;
+      bottom: -24%;
+      right: -12%;
+      background: radial-gradient(circle, rgba(74, 222, 128, 0.34) 0%, rgba(21, 128, 61, 0.15) 46%, transparent 72%);
+      filter: blur(46px);
+    }
+
+    #dg-orb-3 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 740px;
+      max-height: 740px;
+      top: 22%;
+      left: 34%;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.28) 0%, rgba(20, 83, 45, 0.12) 48%, transparent 72%);
+      filter: blur(48px);
+    }
+
+    #dg-orb-4 {
+      width: 62vw;
+      height: 62vw;
+      max-width: 780px;
+      max-height: 780px;
+      bottom: 8%;
+      left: 14%;
+      background: radial-gradient(circle, rgba(22, 163, 74, 0.24) 0%, rgba(5, 46, 22, 0.08) 52%, transparent 74%);
+      filter: blur(44px);
+    }
+
+    #l-orb-1 {
+      width: 76vw;
+      height: 76vw;
+      max-width: 980px;
+      max-height: 980px;
+      top: -24%;
+      left: -16%;
+      background: radial-gradient(circle, rgba(219, 234, 254, 0.72) 0%, rgba(239, 246, 255, 0.32) 48%, transparent 72%);
+      filter: blur(46px);
+    }
+
+    #l-orb-2 {
+      width: 72vw;
+      height: 72vw;
+      max-width: 900px;
+      max-height: 900px;
+      bottom: -22%;
+      right: -14%;
+      background: radial-gradient(circle, rgba(254, 243, 199, 0.44) 0%, rgba(255, 251, 235, 0.22) 48%, transparent 72%);
+      filter: blur(48px);
+    }
+
+    #l-orb-3 {
+      width: 60vw;
+      height: 60vw;
+      max-width: 780px;
+      max-height: 780px;
+      top: 26%;
+      right: 12%;
+      background: radial-gradient(circle, rgba(224, 231, 255, 0.5) 0%, rgba(241, 245, 249, 0.2) 50%, transparent 72%);
+      filter: blur(50px);
+    }
+
+    #l-orb-4 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 740px;
+      max-height: 740px;
+      bottom: 8%;
+      left: 8%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.4) 52%, transparent 74%);
+      filter: blur(36px);
+    }
+
+    .scene {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      will-change: opacity, transform;
+    }
+
+    .char-canvas {
+      display: block;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      transform: translateZ(0);
+      pointer-events: none;
+      -webkit-touch-callout: none;
+    }
+
+    #s1-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 960px;
+      width: 100%;
+      margin-bottom: clamp(160px, 26dvh, 270px);
+      will-change: transform, opacity;
+    }
+
+    #s1-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5.2vw, 4.1rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: #ffffff;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    .name-pink {
+      color: var(--accent-pink);
+    }
+
+    #s1-sub {
+      margin-top: 20px;
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      font-weight: 500;
+      line-height: 1.55;
+      color: #94a3b8;
+      max-width: 620px;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s1-char-wrap {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translate3d(-50%, 100%, 0);
+      width: clamp(270px, 44vw, 440px);
+      max-height: 54dvh;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s1-char-canvas {
+      width: 100%;
+      height: auto;
+      max-height: 54dvh;
+      object-fit: contain;
+      object-position: bottom center;
+      filter: drop-shadow(0 10px 26px rgba(0, 0, 0, 0.35));
+    }
+
+    #s2-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    #s2-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 2.8vw, 2.05rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: #ffffff;
+      text-align: center;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto 32px;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s2-card-stage {
+      position: relative;
+      width: 100%;
+      max-width: 680px;
+      min-height: 270px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .s2-card {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 100%;
+      max-width: 680px;
+      height: fit-content;
+      background-color: var(--card-bg);
+      border-radius: 24px;
+      padding: clamp(26px, 4vw, 42px) clamp(24px, 4.4vw, 46px);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.34),
+        0 4px 16px rgba(0, 0, 0, 0.16);
+      text-align: left;
+      opacity: 0;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+
+    .s2-card-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 2vw, 1.45rem);
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--accent-orange);
+      margin-bottom: 14px;
+    }
+
+    #s2-card-2 .s2-card-title {
+      color: var(--accent-blue);
+    }
+
+    #s2-card-3 .s2-card-title {
+      color: var(--accent-purple);
+    }
+
+    #s2-card-4 .s2-card-title {
+      color: var(--accent-green);
+    }
+
+    .s2-card-body {
+      font-family: var(--font-sans);
+      font-size: clamp(0.98rem, 1.5vw, 1.16rem);
+      font-weight: 500;
+      line-height: 1.65;
+      color: var(--card-body);
+    }
+
+    #s3-anchor {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      max-width: 920px;
+      width: 100%;
+    }
+
+    #s3-char-box {
+      position: absolute;
+      bottom: calc(100% - 4px);
+      left: 50%;
+      width: clamp(165px, 24vw, 240px);
+      aspect-ratio: 1 / 1.12;
+      transform: translate3d(-50%, 0, 0);
+      transform-origin: center bottom;
+      pointer-events: none;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    .s3-pose {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: bottom center;
+      opacity: 0;
+      filter: drop-shadow(0 8px 16px rgba(17, 24, 39, 0.14));
+      will-change: opacity, transform;
+    }
+
+    #s3-phrase {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 4.6vw, 3.6rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink-dark);
+      white-space: nowrap;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    .s3-char {
+      display: inline-block;
+      will-change: transform, opacity;
+    }
+
+    .s3-space {
+      display: inline-block;
+      width: 0.28em;
+    }
+
+    #s4-stage {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      min-height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .s4-line {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      height: fit-content;
+      width: 100%;
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 3.3vw, 2.55rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.38;
+      color: var(--ink-dark);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s5-stage {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    #s5-moscow {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 4.4vw, 3.3rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink-dark);
+      transform-origin: center center;
+      opacity: 0;
+      will-change: transform, opacity, color;
+    }
+
+    #s5-question {
+      margin-top: 14px;
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 4vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.28;
+      color: var(--ink-dark);
+      max-width: 880px;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s6-stage {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    #s6-line1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      color: var(--ink-dark);
+      transform-origin: center center;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s6-line2 {
+      margin-top: 12px;
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 4vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.24;
+      color: var(--accent-blue);
+      max-width: 880px;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s6-line3 {
+      margin-top: 24px;
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.4;
+      color: var(--ink-dark);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s7-stage {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 860px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-bottom: clamp(110px, 18dvh, 190px);
+    }
+
+    #s7-main {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 4.4vw, 3.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink-dark);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s7-sub {
+      margin-top: 16px;
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 2.1vw, 1.45rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      line-height: 1.4;
+      color: var(--ink-muted);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #replay-btn {
+      margin-top: 34px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1px solid rgba(17, 24, 39, 0.14);
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--ink-dark);
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      will-change: transform, opacity;
+    }
+
+    #replay-btn:hover {
+      background: #ffffff;
+      border-color: rgba(37, 99, 235, 0.4);
+      color: var(--accent-blue);
+      transform: translateY(-1px);
+    }
+
+    #replay-btn:active {
+      transform: translateY(0);
+    }
+
+    #s7-char-wrap {
+      position: absolute;
+      bottom: 0;
+      left: clamp(0px, 2vw, 32px);
+      width: clamp(290px, 42vw, 520px);
+      max-height: 68dvh;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    #s7-char-canvas {
+      width: 100%;
+      height: auto;
+      max-height: 68dvh;
+      object-fit: contain;
+      object-position: bottom left;
+      filter: drop-shadow(0 12px 24px rgba(15, 23, 42, 0.12));
+    }
+
+    #progress-track {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.12);
+      pointer-events: none;
+      transition: background-color 0.3s ease;
+    }
+
+    #progress-track.light {
+      background: rgba(15, 23, 42, 0.08);
+    }
+
+    #progress-fill {
+      width: 0%;
+      height: 100%;
+      background: var(--accent-blue);
+      will-change: width, background-color;
+    }
+
+    @media (max-width: 640px) {
+      .scene {
+        padding: 18px;
+      }
+
+      #s1-content {
+        margin-bottom: clamp(190px, 34dvh, 290px);
+      }
+
+      #s1-char-wrap {
+        width: clamp(240px, 72vw, 340px);
+        max-height: 46dvh;
+      }
+
+      #s1-char-canvas {
+        max-height: 46dvh;
+      }
+
+      #s2-heading {
+        margin-bottom: 24px;
+      }
+
+      #s2-card-stage {
+        min-height: 300px;
+      }
+
+      .s2-card {
+        border-radius: 20px;
+        padding: 24px 22px;
+      }
+
+      #s3-phrase {
+        white-space: normal;
+        font-size: clamp(1.55rem, 7.2vw, 2.3rem);
+      }
+
+      #s3-char-box {
+        width: clamp(145px, 44vw, 200px);
+      }
+
+      #s7-stage {
+        margin-bottom: clamp(160px, 28dvh, 250px);
+      }
+
+      #s7-char-wrap {
+        width: clamp(230px, 68vw, 330px);
+        max-height: 48dvh;
+        left: 0;
+      }
+
+      #s7-char-canvas {
+        max-height: 48dvh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main id="stage" aria-label="Персональное сообщение для Анастасии">
+    <div class="bg-layer" id="bg-dark" aria-hidden="true">
+      <div class="shimmer-orb" id="d-orb-1"></div>
+      <div class="shimmer-orb" id="d-orb-2"></div>
+      <div class="shimmer-orb" id="d-orb-3"></div>
+      <div class="shimmer-orb" id="d-orb-4"></div>
+    </div>
+
+    <div class="bg-layer" id="bg-dark-orange" aria-hidden="true">
+      <div class="shimmer-orb" id="do-orb-1"></div>
+      <div class="shimmer-orb" id="do-orb-2"></div>
+      <div class="shimmer-orb" id="do-orb-3"></div>
+      <div class="shimmer-orb" id="do-orb-4"></div>
+    </div>
+
+    <div class="bg-layer" id="bg-dark-purple" aria-hidden="true">
+      <div class="shimmer-orb" id="dp-orb-1"></div>
+      <div class="shimmer-orb" id="dp-orb-2"></div>
+      <div class="shimmer-orb" id="dp-orb-3"></div>
+      <div class="shimmer-orb" id="dp-orb-4"></div>
+    </div>
+
+    <div class="bg-layer" id="bg-dark-green" aria-hidden="true">
+      <div class="shimmer-orb" id="dg-orb-1"></div>
+      <div class="shimmer-orb" id="dg-orb-2"></div>
+      <div class="shimmer-orb" id="dg-orb-3"></div>
+      <div class="shimmer-orb" id="dg-orb-4"></div>
+    </div>
+
+    <div class="bg-layer" id="bg-light" aria-hidden="true">
+      <div class="shimmer-orb" id="l-orb-1"></div>
+      <div class="shimmer-orb" id="l-orb-2"></div>
+      <div class="shimmer-orb" id="l-orb-3"></div>
+      <div class="shimmer-orb" id="l-orb-4"></div>
+    </div>
+
+    <section class="scene" id="scene-1" aria-label="Приветствие">
+      <div id="s1-content">
+        <h1 id="s1-title"><span class="name-pink">Анастасия</span>, добрый день!</h1>
+        <p id="s1-sub">Спасибо, что уделили время и заглянули на эту страницу.</p>
+      </div>
+      <div id="s1-char-wrap" aria-hidden="true">
+        <canvas
+          id="s1-char-canvas"
+          class="char-canvas"
+          width="600"
+          height="660"
+          data-cdn="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D0%BC%D0%B2%D0%B0%D0%BC%D0%B0%D0%B2%D0%BC.png"
+          data-raw="https://raw.githubusercontent.com/barinov14chef/media/main/%D0%BC%D0%B2%D0%B0%D0%BC%D0%B0%D0%B2%D0%BC.png"
+        ></canvas>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-2" aria-label="О возможном сотрудничестве">
+      <div id="s2-stack">
+        <h2 id="s2-heading">Немного о возможном сотрудничестве</h2>
+        <div id="s2-card-stage">
+          <article class="s2-card" id="s2-card-1">
+            <h3 class="s2-card-title">Будущие проекты</h3>
+            <p class="s2-card-body">
+              Не исключаю, что уже скоро мне действительно понадобится Ваша помощь в реализации творческих идей и различных мероприятий.
+            </p>
+          </article>
+
+          <article class="s2-card" id="s2-card-2">
+            <h3 class="s2-card-title">Продвижение и косплей</h3>
+            <p class="s2-card-body">
+              Сейчас в разработке находятся несколько новых проектов, и для их раскрутки вполне может пригодиться реклама с Вашим участием в качестве косплеера.
+            </p>
+          </article>
+
+          <article class="s2-card" id="s2-card-3">
+            <h3 class="s2-card-title">Озвучивание персонажей</h3>
+            <p class="s2-card-body">
+              Кроме того, в отдельных работах планируется озвучка героев под чуткой режиссурой — с удовольствием позову Вас попробовать себя в этом направлении, если такой формат окажется по душе.
+            </p>
+          </article>
+
+          <article class="s2-card" id="s2-card-4">
+            <h3 class="s2-card-title">Открытость к диалогу</h3>
+            <p class="s2-card-body">
+              Пока речь идёт лишь о перспективах сотрудничества, а не о конкретном заказе. Хотелось бы сохранить контакт, чтобы написать Вам, когда появится подходящий повод.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-3" aria-label="Переход">
+      <div id="s3-anchor">
+        <div id="s3-char-box" aria-hidden="true">
+          <canvas
+            class="s3-pose char-canvas"
+            id="s3-pose-1"
+            width="600"
+            height="672"
+            data-cdn="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D1%8B%D0%B2%D1%81%D1%87%D1%81.png"
+            data-raw="https://raw.githubusercontent.com/barinov14chef/media/main/%D1%8B%D0%B2%D1%81%D1%87%D1%81.png"
+          ></canvas>
+          <canvas
+            class="s3-pose char-canvas"
+            id="s3-pose-2"
+            width="600"
+            height="672"
+            data-cdn="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D0%B2%D0%B0%D0%BC%D0%B0%D0%BC%D1%81.png"
+            data-raw="https://raw.githubusercontent.com/barinov14chef/media/main/%D0%B2%D0%B0%D0%BC%D0%B0%D0%BC%D1%81.png"
+          ></canvas>
+          <canvas
+            class="s3-pose char-canvas"
+            id="s3-pose-3"
+            width="600"
+            height="672"
+            data-cdn="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D1%8B%D0%B2%D1%81%D0%B2%D0%B2%D0%BC.png"
+            data-raw="https://raw.githubusercontent.com/barinov14chef/media/main/%D1%8B%D0%B2%D1%81%D0%B2%D0%B2%D0%BC.png"
+          ></canvas>
+        </div>
+        <h2 id="s3-phrase" aria-label="Но есть ещё кое-что..."></h2>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-4" aria-label="Личная причина">
+      <div id="s4-stage">
+        <p class="s4-line" id="s4-line-1">
+          Признаюсь, у этого сайта несколько иная причина появления.
+        </p>
+        <p class="s4-line" id="s4-line-2">
+          Мне хотелось бы поболтать с Вами уже вне профессионального контекста.
+        </p>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-5" aria-label="Приглашение познакомиться">
+      <div id="s5-stage">
+        <p id="s5-moscow">Вы ведь из Москвы?</p>
+        <h2 id="s5-question">Как Вы смотрите на то, чтобы познакомиться?</h2>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-6" aria-label="Заключительная мысль">
+      <div id="s6-stage">
+        <p id="s6-line1">Думаю, это было неожиданно.</p>
+        <h2 id="s6-line2">А ещё думаю, что смог Вас удивить.</h2>
+        <p id="s6-line3">Буду ждать Ваш положительный ответ!</p>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-7" aria-label="Финал">
+      <div id="s7-stage">
+        <h2 id="s7-main">Ну... я надеюсь на это.</h2>
+        <p id="s7-sub">извините, если засмущал ;)</p>
+        <button id="replay-btn" type="button" aria-label="Смотреть презентацию сначала">
+          <span>↻</span>
+          <span>Смотреть сначала</span>
+        </button>
+      </div>
+      <div id="s7-char-wrap" aria-hidden="true">
+        <canvas
+          id="s7-char-canvas"
+          class="char-canvas"
+          width="600"
+          height="660"
+          data-cdn="https://cdn.jsdelivr.net/gh/barinov14chef/media@main/%D0%B2%D1%8B%D0%B0%D1%81%D1%81.png"
+          data-raw="https://raw.githubusercontent.com/barinov14chef/media/main/%D0%B2%D1%8B%D0%B0%D1%81%D1%81.png"
+        ></canvas>
+      </div>
+    </section>
+
+    <div id="progress-track" aria-hidden="true">
+      <div id="progress-fill"></div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+      const lerp = (a, b, t) => a + (b - a) * t;
+      const norm = (t, start, end) => clamp((t - start) / (end - start), 0, 1);
+
+      const easeOutCubic = (x) => 1 - Math.pow(1 - x, 3);
+      const easeInCubic = (x) => x * x * x;
+      const easeInQuart = (x) => x * x * x * x;
+      const easeInOutCubic = (x) =>
+        x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+      const easeOutQuart = (x) => 1 - Math.pow(1 - x, 4);
+
+      function envelope(t, inStart, inEnd, outStart, outEnd) {
+        if (t <= inStart || t >= outEnd) return 0;
+        if (t < inEnd) return easeOutCubic(norm(t, inStart, inEnd));
+        if (t > outStart) return 1 - easeInCubic(norm(t, outStart, outEnd));
+        return 1;
+      }
+
+      function lerpRGB(c1, c2, p) {
+        const r = Math.round(lerp(c1[0], c2[0], p));
+        const g = Math.round(lerp(c1[1], c2[1], p));
+        const b = Math.round(lerp(c1[2], c2[2], p));
+        return `rgb(${r}, ${g}, ${b})`;
+      }
+
+      function paintImageToCanvas(canvasEl, img) {
+        if (!canvasEl || !img || !img.naturalWidth) return;
+        if (canvasEl.width !== img.naturalWidth) {
+          canvasEl.width = img.naturalWidth;
+        }
+        if (canvasEl.height !== img.naturalHeight) {
+          canvasEl.height = img.naturalHeight;
+        }
+        const ctx = canvasEl.getContext('2d');
+        if (ctx) {
+          ctx.clearRect(0, 0, canvasEl.width, canvasEl.height);
+          ctx.drawImage(img, 0, 0);
+        }
+        canvasEl._img = img;
+      }
+
+      function loadSpriteToCanvas(canvasEl) {
+        return new Promise((resolve) => {
+          const cdnUrl = canvasEl.getAttribute('data-cdn');
+          const rawUrl = canvasEl.getAttribute('data-raw');
+          let settled = false;
+
+          const finish = (img) => {
+            if (settled) return;
+            settled = true;
+            if (typeof img.decode === 'function') {
+              img.decode()
+                .then(() => {
+                  paintImageToCanvas(canvasEl, img);
+                  resolve();
+                })
+                .catch(() => {
+                  paintImageToCanvas(canvasEl, img);
+                  resolve();
+                });
+            } else {
+              paintImageToCanvas(canvasEl, img);
+              resolve();
+            }
+          };
+
+          const startLoader = (url, onFail) => {
+            const img = new Image();
+            img.referrerPolicy = 'no-referrer';
+            img.decoding = 'async';
+            img.onload = () => finish(img);
+            img.onerror = () => {
+              if (onFail) onFail();
+              else if (!settled) {
+                settled = true;
+                resolve();
+              }
+            };
+            img.src = url;
+            if (img.complete && img.naturalWidth > 0) {
+              finish(img);
+            }
+          };
+
+          let fallbackStarted = false;
+          const triggerFallback = () => {
+            if (settled || fallbackStarted || !rawUrl) return;
+            fallbackStarted = true;
+            startLoader(rawUrl, null);
+          };
+
+          startLoader(cdnUrl, triggerFallback);
+          setTimeout(triggerFallback, 550);
+        });
+      }
+
+      function warmUpAllCanvases() {
+        const canvases = Array.from(document.querySelectorAll('canvas.char-canvas'));
+        const promises = canvases.map((c) => loadSpriteToCanvas(c));
+        return {
+          firstReady: promises[0] || Promise.resolve(),
+          allReady: Promise.all(promises)
+        };
+      }
+
+      function refreshCanvases(canvases) {
+        for (let i = 0; i < canvases.length; i++) {
+          const c = canvases[i];
+          if (c && c._img) {
+            if (typeof c._img.decode === 'function') {
+              c._img.decode().then(() => paintImageToCanvas(c, c._img)).catch(() => {});
+            } else {
+              paintImageToCanvas(c, c._img);
+            }
+          }
+        }
+      }
+
+      function initPresentation() {
+        try {
+          const { firstReady } = warmUpAllCanvases();
+          let s3Warmed = false;
+          let s7Warmed = false;
+
+          document.addEventListener('contextmenu', (e) => e.preventDefault());
+          document.addEventListener('dragstart', (e) => e.preventDefault());
+          document.addEventListener('keydown', (e) => {
+            const key = (e.key || '').toLowerCase();
+            if (
+              e.key === 'F12' ||
+              ((e.ctrlKey || e.metaKey) && (key === 's' || key === 'u')) ||
+              ((e.ctrlKey || e.metaKey) && e.shiftKey && (key === 'i' || key === 'j' || key === 'c'))
+            ) {
+              e.preventDefault();
+            }
+          });
+
+          const TOTAL_DURATION = 81.5;
+          let currentTime = 0;
+          let lastFrameTime = null;
+          let rafId = null;
+
+          const reducedMotion =
+            window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+          const bgDark = document.getElementById('bg-dark');
+          const bgDarkOrange = document.getElementById('bg-dark-orange');
+          const bgDarkPurple = document.getElementById('bg-dark-purple');
+          const bgDarkGreen = document.getElementById('bg-dark-green');
+          const bgLight = document.getElementById('bg-light');
+
+          const dOrbs = [
+            document.getElementById('d-orb-1'),
+            document.getElementById('d-orb-2'),
+            document.getElementById('d-orb-3'),
+            document.getElementById('d-orb-4')
+          ];
+          const doOrbs = [
+            document.getElementById('do-orb-1'),
+            document.getElementById('do-orb-2'),
+            document.getElementById('do-orb-3'),
+            document.getElementById('do-orb-4')
+          ];
+          const dpOrbs = [
+            document.getElementById('dp-orb-1'),
+            document.getElementById('dp-orb-2'),
+            document.getElementById('dp-orb-3'),
+            document.getElementById('dp-orb-4')
+          ];
+          const dgOrbs = [
+            document.getElementById('dg-orb-1'),
+            document.getElementById('dg-orb-2'),
+            document.getElementById('dg-orb-3'),
+            document.getElementById('dg-orb-4')
+          ];
+          const lOrbs = [
+            document.getElementById('l-orb-1'),
+            document.getElementById('l-orb-2'),
+            document.getElementById('l-orb-3'),
+            document.getElementById('l-orb-4')
+          ];
+
+          const s1 = document.getElementById('scene-1');
+          const s1Content = document.getElementById('s1-content');
+          const s1Title = document.getElementById('s1-title');
+          const s1Sub = document.getElementById('s1-sub');
+          const s1CharWrap = document.getElementById('s1-char-wrap');
+
+          const s2 = document.getElementById('scene-2');
+          const s2Heading = document.getElementById('s2-heading');
+          const s2Card1 = document.getElementById('s2-card-1');
+          const s2Card2 = document.getElementById('s2-card-2');
+          const s2Card3 = document.getElementById('s2-card-3');
+          const s2Card4 = document.getElementById('s2-card-4');
+
+          const s3 = document.getElementById('scene-3');
+          const s3CharBox = document.getElementById('s3-char-box');
+          const s3Pose1 = document.getElementById('s3-pose-1');
+          const s3Pose2 = document.getElementById('s3-pose-2');
+          const s3Pose3 = document.getElementById('s3-pose-3');
+          const s3Phrase = document.getElementById('s3-phrase');
+
+          const s4 = document.getElementById('scene-4');
+          const s4Line1 = document.getElementById('s4-line-1');
+          const s4Line2 = document.getElementById('s4-line-2');
+
+          const s5 = document.getElementById('scene-5');
+          const s5Moscow = document.getElementById('s5-moscow');
+          const s5Question = document.getElementById('s5-question');
+
+          const s6 = document.getElementById('scene-6');
+          const s6Line1 = document.getElementById('s6-line1');
+          const s6Line2 = document.getElementById('s6-line2');
+          const s6Line3 = document.getElementById('s6-line3');
+
+          const s7 = document.getElementById('scene-7');
+          const s7Main = document.getElementById('s7-main');
+          const s7Sub = document.getElementById('s7-sub');
+          const s7CharWrap = document.getElementById('s7-char-wrap');
+          const s7CharCanvas = document.getElementById('s7-char-canvas');
+          const replayBtn = document.getElementById('replay-btn');
+
+          const progressTrack = document.getElementById('progress-track');
+          const progressFill = document.getElementById('progress-fill');
+
+          const phraseText = 'Но есть ещё кое-что...';
+          const charItems = [];
+          s3Phrase.innerHTML = '';
+
+          const chars = Array.from(phraseText);
+          chars.forEach((ch, idx) => {
+            if (ch === ' ') {
+              const sp = document.createElement('span');
+              sp.className = 's3-space';
+              sp.textContent = '\u00A0';
+              s3Phrase.appendChild(sp);
+            } else {
+              const span = document.createElement('span');
+              span.className = 's3-char';
+              span.textContent = ch;
+              s3Phrase.appendChild(span);
+
+              const centerRatio = (idx - (chars.length - 1) / 2) / (chars.length / 2);
+              const seed = Math.sin((idx + 1) * 19.37);
+              const seed2 = Math.cos((idx + 1) * 7.91);
+
+              charItems.push({
+                el: span,
+                delay: Math.abs(centerRatio) * 0.14 + Math.abs(seed2) * 0.05,
+                vx: centerRatio * 56 + seed * 24,
+                rotEnd: centerRatio * 42 + seed * 28,
+                fallDist: 420 + Math.abs(seed2) * 180
+              });
+            }
+          });
+
+          function setSceneState(el, opacity, interactive) {
+            if (opacity <= 0.002) {
+              el.style.opacity = '0';
+              el.style.visibility = 'hidden';
+              el.style.pointerEvents = 'none';
+            } else {
+              el.style.opacity = opacity.toFixed(4);
+              el.style.visibility = 'visible';
+              el.style.pointerEvents = interactive ? 'auto' : 'none';
+            }
+          }
+
+          function animateOrbGroup(orbs, t, phaseOffset) {
+            if (reducedMotion) return;
+            for (let i = 0; i < orbs.length; i++) {
+              const orb = orbs[i];
+              if (!orb) continue;
+              const p = t * (0.28 + i * 0.06) + phaseOffset + i * 1.7;
+              const x = Math.sin(p) * 34;
+              const y = Math.cos(p * 0.85) * 28;
+              const sc = 1 + Math.sin(p * 1.2) * 0.06;
+              const op = 0.82 + Math.cos(p * 1.1) * 0.18;
+              orb.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+              orb.style.opacity = op.toFixed(3);
+            }
+          }
+
+          function animateCardSwipe(cardEl, t, inStart, inEnd, outStart, outEnd, mScale) {
+            if (t <= inStart || t >= outEnd) {
+              cardEl.style.opacity = '0';
+              cardEl.style.transform = 'translate3d(115%, 0, 0)';
+              return;
+            }
+            if (t < inEnd) {
+              const p = easeOutQuart(norm(t, inStart, inEnd));
+              const xPct = (1 - p) * 115;
+              cardEl.style.opacity = clamp(p * 1.25, 0, 1).toFixed(4);
+              cardEl.style.transform = `translate3d(${xPct.toFixed(2)}%, 0, 0)`;
+              return;
+            }
+            if (t > outStart) {
+              const p = easeInCubic(norm(t, outStart, outEnd));
+              const xPct = -p * 115;
+              cardEl.style.opacity = clamp(1 - p * 1.15, 0, 1).toFixed(4);
+              cardEl.style.transform = `translate3d(${xPct.toFixed(2)}%, 0, 0)`;
+              return;
+            }
+            const floatY = reducedMotion ? 0 : Math.sin((t - inEnd) * 1.4) * 2.5 * mScale;
+            cardEl.style.opacity = '1';
+            cardEl.style.transform = `translate3d(0, ${floatY.toFixed(2)}px, 0)`;
+          }
+
+          function render(t) {
+            const mScale = reducedMotion ? 0 : 1;
+
+            animateOrbGroup(dOrbs, t, 0);
+            animateOrbGroup(doOrbs, t, 1.3);
+            animateOrbGroup(dpOrbs, t, 2.7);
+            animateOrbGroup(dgOrbs, t, 4.1);
+            animateOrbGroup(lOrbs, t, 5.5);
+
+            // Background transitions (+1.0s per card):
+            // 0 - 6.6s: Dark Blue (#bg-dark)
+            // 6.6 - 17.4s: Dark Orange (#bg-dark-orange)
+            // 17.4 - 26.75s: Dark Blue (#bg-dark)
+            // 26.75 - 37.35s: Dark Purple (#bg-dark-purple)
+            // 37.35 - 47.2s: Dark Green (#bg-dark-green)
+            // 46.7s+: Shimmering White (#bg-light)
+            const orangeOp = envelope(t, 6.6, 7.3, 16.8, 17.4);
+            const purpleOp = envelope(t, 26.75, 27.35, 36.8, 37.35);
+            const greenOp = envelope(t, 36.75, 37.35, 46.6, 47.2);
+            const lightOp = easeInOutCubic(norm(t, 46.7, 47.6));
+
+            bgDark.style.opacity = lightOp >= 0.999 ? '0' : '1';
+            bgDarkOrange.style.opacity = orangeOp.toFixed(4);
+            bgDarkPurple.style.opacity = purpleOp.toFixed(4);
+            bgDarkGreen.style.opacity = greenOp.toFixed(4);
+            bgLight.style.opacity = lightOp.toFixed(4);
+
+            // Progress bar
+            const pct = clamp((t / TOTAL_DURATION) * 100, 0, 100);
+            progressFill.style.width = `${pct.toFixed(3)}%`;
+            if (t >= 47.1) {
+              progressTrack.classList.add('light');
+            } else {
+              progressTrack.classList.remove('light');
+            }
+
+            if (orangeOp > 0.5) {
+              progressFill.style.backgroundColor = '#ea580c';
+            } else if (purpleOp > 0.5) {
+              progressFill.style.backgroundColor = '#7c3aed';
+            } else if (greenOp > 0.5) {
+              progressFill.style.backgroundColor = '#16a34a';
+            } else {
+              progressFill.style.backgroundColor = '#2563eb';
+            }
+
+            // =========================================================
+            // SCENE 1: Greeting (0.0s - 6.6s)
+            // =========================================================
+            const s1Op = envelope(t, 0.0, 0.35, 5.75, 6.55);
+            setSceneState(s1, s1Op, false);
+
+            if (s1Op > 0.002) {
+              const titleIn = easeOutQuart(norm(t, 0.25, 1.05));
+              const subIn = easeOutQuart(norm(t, 0.95, 1.75));
+              const outP = easeInCubic(norm(t, 5.75, 6.55));
+
+              const textOutY = -outP * 18 * mScale;
+              s1Content.style.opacity = (1 - outP).toFixed(4);
+              s1Content.style.transform = `translate3d(0, ${textOutY.toFixed(2)}px, 0)`;
+
+              s1Title.style.opacity = titleIn.toFixed(4);
+              s1Title.style.transform = `translate3d(0, ${((1 - titleIn) * 22 * mScale).toFixed(2)}px, 0)`;
+
+              s1Sub.style.opacity = subIn.toFixed(4);
+              s1Sub.style.transform = `translate3d(0, ${((1 - subIn) * 18 * mScale).toFixed(2)}px, 0)`;
+
+              const charIn = easeOutQuart(norm(t, 1.45, 2.3));
+              const charOp = clamp(charIn * 1.3, 0, 1) * (1 - outP);
+              const slideY = (1 - charIn) * 100 + outP * 32;
+
+              let microX = 0;
+              let microRot = 0;
+              if (!reducedMotion && t >= 1.45) {
+                const dtChar = t - 1.45;
+                const decay = Math.exp(-dtChar * 3.8);
+                microX = Math.sin(dtChar * 22) * 1.3 * decay;
+                microRot = Math.sin(dtChar * 18) * 0.45 * decay + Math.sin(t * 1.5) * 0.35;
+              }
+
+              s1CharWrap.style.opacity = charOp.toFixed(4);
+              s1CharWrap.style.transform = `translate3d(calc(-50% + ${microX.toFixed(2)}px), ${slideY.toFixed(2)}%, 0) rotate(${microRot.toFixed(2)}deg)`;
+            }
+
+            // =========================================================
+            // SCENE 2: Collaboration Cards (6.7s - 47.1s, +1.0s per card)
+            // =========================================================
+            const s2Op = envelope(t, 6.7, 7.2, 46.5, 47.05);
+            setSceneState(s2, s2Op, false);
+
+            if (s2Op > 0.002) {
+              const headIn = easeOutQuart(norm(t, 6.8, 7.45));
+              const headOut = easeInCubic(norm(t, 46.4, 47.0));
+              s2Heading.style.opacity = (headIn * (1 - headOut)).toFixed(4);
+              s2Heading.style.transform = `translate3d(0, ${((1 - headIn) * 18 * mScale - headOut * 14 * mScale).toFixed(2)}px, 0)`;
+
+              animateCardSwipe(s2Card1, t, 7.1, 7.46, 16.72, 17.0, mScale);
+              animateCardSwipe(s2Card2, t, 17.02, 17.36, 26.72, 27.0, mScale);
+              animateCardSwipe(s2Card3, t, 27.02, 27.36, 36.72, 37.0, mScale);
+              animateCardSwipe(s2Card4, t, 37.02, 37.36, 46.55, 46.95, mScale);
+            }
+
+            // =========================================================
+            // SCENE 3: "Но есть ещё кое-что..." + 3 Poses + Letter Collapse
+            // =========================================================
+            const s3Op = envelope(t, 47.95, 48.45, 51.4, 51.95);
+            setSceneState(s3, s3Op, false);
+
+            if (!s3Warmed && t >= 46.6 && t < 48.0) {
+              s3Warmed = true;
+              refreshCanvases([s3Pose1, s3Pose2, s3Pose3]);
+            }
+
+            if (s3Op > 0.002) {
+              const textIn = easeOutQuart(norm(t, 48.0, 48.6));
+              const charIn = easeOutQuart(norm(t, 48.15, 48.7));
+
+              s3Phrase.style.opacity = textIn.toFixed(4);
+              s3Phrase.style.transform = `translate3d(0, ${((1 - textIn) * 14 * mScale).toFixed(2)}px, 0)`;
+
+              const SMASH_T = 49.95;
+              const FALL_T = 50.53;
+
+              let charX = 0;
+              let charY = (1 - charIn) * 18 * mScale;
+              let scaleX = 1;
+              let scaleY = 1;
+              let charRot = 0;
+              let charOp = charIn;
+
+              if (t < SMASH_T) {
+                s3Pose1.style.opacity = '1';
+                s3Pose2.style.opacity = '0.0001';
+                s3Pose3.style.opacity = '0.0001';
+
+                if (!reducedMotion && t > 48.6) {
+                  const hop = Math.abs(Math.sin((t - 48.6) * 5.2));
+                  charY -= hop * 4.5;
+                }
+              } else if (t < FALL_T) {
+                s3Pose1.style.opacity = '0';
+                s3Pose2.style.opacity = '1';
+                s3Pose3.style.opacity = '0.0001';
+
+                const dtSmash = t - SMASH_T;
+                const squashDecay = Math.exp(-dtSmash * 9.5);
+                const squashWave = Math.sin(dtSmash * 28) * squashDecay;
+                scaleX = 1 + squashWave * 0.14 * mScale;
+                scaleY = 1 - squashWave * 0.14 * mScale;
+                charY = (1 - squashDecay) * 10 * mScale + Math.abs(squashWave) * 4 * mScale;
+                charX = Math.sin(dtSmash * 44) * 5 * squashDecay * mScale;
+              } else {
+                s3Pose1.style.opacity = '0';
+                s3Pose2.style.opacity = '0';
+                s3Pose3.style.opacity = '1';
+
+                const fallP = easeInQuart(norm(t, FALL_T, FALL_T + 0.62));
+                const dropDist = Math.max(window.innerHeight * 0.78, 540);
+                charY = 10 * mScale + fallP * dropDist;
+                charRot = fallP * 11 * mScale;
+                charOp = 1 - easeInCubic(norm(t, FALL_T + 0.42, FALL_T + 0.62));
+              }
+
+              s3CharBox.style.opacity = clamp(charOp, 0, 1).toFixed(4);
+              s3CharBox.style.transform = `translate3d(calc(-50% + ${charX.toFixed(2)}px), ${charY.toFixed(2)}px, 0) scale(${scaleX.toFixed(3)}, ${scaleY.toFixed(3)}) rotate(${charRot.toFixed(2)}deg)`;
+
+              for (let i = 0; i < charItems.length; i++) {
+                const item = charItems[i];
+                if (t <= SMASH_T + item.delay) {
+                  item.el.style.opacity = '1';
+                  item.el.style.transform = 'translate3d(0, 0, 0) rotate(0deg)';
+                } else {
+                  const p = norm(t, SMASH_T + item.delay, SMASH_T + item.delay + 0.92);
+                  const grav = easeInQuart(p);
+                  const dx = item.vx * p * mScale;
+                  const dy = item.fallDist * grav * mScale;
+                  const rot = item.rotEnd * p * mScale;
+                  const op = 1 - easeInCubic(norm(p, 0.55, 1));
+                  item.el.style.opacity = op.toFixed(4);
+                  item.el.style.transform = `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) rotate(${rot.toFixed(2)}deg)`;
+                }
+              }
+            }
+
+            // =========================================================
+            // SCENE 4: Personal Reason (52.1s - 60.6s) — sequential, zero overlap
+            // =========================================================
+            const s4Op = envelope(t, 52.1, 52.55, 60.05, 60.6);
+            setSceneState(s4, s4Op, false);
+
+            if (s4Op > 0.002) {
+              const l1In = easeOutQuart(norm(t, 52.15, 52.75));
+              const l1Out = easeInCubic(norm(t, 55.75, 56.2));
+              const l1Y = (1 - l1In) * 20 * mScale - l1Out * 28 * mScale;
+              s4Line1.style.opacity = (l1In * (1 - l1Out)).toFixed(4);
+              s4Line1.style.transform = `translate3d(0, ${l1Y.toFixed(2)}px, 0)`;
+
+              const l2In = easeOutQuart(norm(t, 56.3, 56.85));
+              const l2Out = easeInCubic(norm(t, 60.05, 60.6));
+              const l2Y = (1 - l2In) * 24 * mScale - l2Out * 20 * mScale;
+              s4Line2.style.opacity = (l2In * (1 - l2Out)).toFixed(4);
+              s4Line2.style.transform = `translate3d(0, ${l2Y.toFixed(2)}px, 0)`;
+            }
+
+            // =========================================================
+            // SCENE 5: Moscow Invitation (60.7s - 66.2s)
+            // =========================================================
+            const s5Op = envelope(t, 60.7, 61.15, 65.65, 66.2);
+            setSceneState(s5, s5Op, false);
+
+            if (s5Op > 0.002) {
+              const mIn = easeOutQuart(norm(t, 60.75, 61.25));
+              const mShift = easeInOutCubic(norm(t, 62.2, 62.7));
+              const mOut = easeInCubic(norm(t, 65.65, 66.2));
+
+              const mY = (1 - mIn) * 18 * mScale - mShift * 10 * mScale - mOut * 16 * mScale;
+              const mSc = lerp(1, 0.72, mShift);
+              s5Moscow.style.opacity = (mIn * (1 - mOut)).toFixed(4);
+              s5Moscow.style.transform = `translate3d(0, ${mY.toFixed(2)}px, 0) scale(${mSc.toFixed(3)})`;
+              s5Moscow.style.color = lerpRGB([17, 24, 39], [37, 99, 235], mShift);
+
+              const qIn = easeOutQuart(norm(t, 62.3, 62.85));
+              const qY = (1 - qIn) * 22 * mScale - mOut * 16 * mScale;
+              s5Question.style.opacity = (qIn * (1 - mOut)).toFixed(4);
+              s5Question.style.transform = `translate3d(0, ${qY.toFixed(2)}px, 0)`;
+            }
+
+            // =========================================================
+            // SCENE 6: Closing Thought (66.3s - 76.2s)
+            // =========================================================
+            const s6Op = envelope(t, 66.3, 66.75, 75.55, 76.2);
+            setSceneState(s6, s6Op, false);
+
+            if (s6Op > 0.002) {
+              const l1In = easeOutQuart(norm(t, 66.35, 66.85));
+              const l1Shift = easeInOutCubic(norm(t, 68.15, 68.65));
+              const s6Out = easeInCubic(norm(t, 75.55, 76.2));
+
+              const l1Y = (1 - l1In) * 18 * mScale - l1Shift * 10 * mScale - s6Out * 16 * mScale;
+              const l1Sc = lerp(1, 0.84, l1Shift);
+              s6Line1.style.opacity = (l1In * (1 - s6Out)).toFixed(4);
+              s6Line1.style.transform = `translate3d(0, ${l1Y.toFixed(2)}px, 0) scale(${l1Sc.toFixed(3)})`;
+
+              const l2In = easeOutQuart(norm(t, 68.25, 68.8));
+              const l2Y = (1 - l2In) * 22 * mScale - s6Out * 16 * mScale;
+              s6Line2.style.opacity = (l2In * (1 - s6Out)).toFixed(4);
+              s6Line2.style.transform = `translate3d(0, ${l2Y.toFixed(2)}px, 0)`;
+
+              const l3In = easeOutQuart(norm(t, 70.4, 71.0));
+              const l3Y = (1 - l3In) * 18 * mScale - s6Out * 16 * mScale;
+              s6Line3.style.opacity = (l3In * (1 - s6Out)).toFixed(4);
+              s6Line3.style.transform = `translate3d(0, ${l3Y.toFixed(2)}px, 0)`;
+            }
+
+            // =========================================================
+            // SCENE 7: Final Scene + Bottom-Left Character + Replay
+            // =========================================================
+            const s7In = easeOutCubic(norm(t, 76.35, 77.05));
+            const replayIn = easeOutQuart(norm(t, 79.75, 80.55));
+            setSceneState(s7, s7In, replayIn > 0.35);
+
+            if (!s7Warmed && t >= 74.5 && t < 76.4) {
+              s7Warmed = true;
+              refreshCanvases([s7CharCanvas]);
+            }
+
+            if (s7In > 0.002) {
+              const mainIn = easeOutQuart(norm(t, 76.35, 77.1));
+              s7Main.style.opacity = mainIn.toFixed(4);
+              s7Main.style.transform = `translate3d(0, ${((1 - mainIn) * 20 * mScale).toFixed(2)}px, 0)`;
+
+              const subIn = easeOutQuart(norm(t, 78.35, 79.05));
+              s7Sub.style.opacity = subIn.toFixed(4);
+              s7Sub.style.transform = `translate3d(0, ${((1 - subIn) * 14 * mScale).toFixed(2)}px, 0)`;
+
+              replayBtn.style.opacity = replayIn.toFixed(4);
+              replayBtn.style.pointerEvents = replayIn > 0.35 ? 'auto' : 'none';
+              replayBtn.style.transform = `translate3d(0, ${((1 - replayIn) * 12 * mScale).toFixed(2)}px, 0)`;
+
+              const charIn = easeOutQuart(norm(t, 76.35, 77.2));
+              const sway = reducedMotion ? 0 : Math.sin((t - 76.35) * 1.4) * 0.6;
+              const charSlideY = (1 - charIn) * 24 * mScale;
+              s7CharWrap.style.opacity = charIn.toFixed(4);
+              s7CharWrap.style.transform = `translate3d(0, ${charSlideY.toFixed(2)}px, 0) rotate(${sway.toFixed(2)}deg)`;
+            }
+          }
+
+          function tick(now) {
+            if (lastFrameTime === null) {
+              lastFrameTime = now;
+            }
+            const dt = Math.min((now - lastFrameTime) / 1000, 0.1);
+            lastFrameTime = now;
+
+            currentTime = Math.min(TOTAL_DURATION, currentTime + dt);
+            render(currentTime);
+
+            if (currentTime < TOTAL_DURATION) {
+              rafId = requestAnimationFrame(tick);
+            } else {
+              rafId = null;
+            }
+          }
+
+          function startLoop() {
+            if (rafId !== null) {
+              cancelAnimationFrame(rafId);
+            }
+            lastFrameTime = null;
+            rafId = requestAnimationFrame(tick);
+          }
+
+          function restartPresentation() {
+            currentTime = 0;
+            lastFrameTime = null;
+            s3Warmed = false;
+            s7Warmed = false;
+            render(0);
+            startLoop();
+          }
+
+          replayBtn.addEventListener('click', restartPresentation);
+
+          render(0);
+
+          let started = false;
+          const launch = () => {
+            if (started) return;
+            started = true;
+            startLoop();
+          };
+
+          firstReady.then(launch);
+          setTimeout(launch, 750);
+        } catch (err) {
+          console.error('Presentation error:', err);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initPresentation);
+      } else {
+        initPresentation();
+      }
+    })();
+  </script>
+</body>
+</html>
